@@ -42,7 +42,14 @@ jobs:
 
       - name: Generate new md
         run: |
-          python main.py "${{ secrets.G_T }}" "${{ github.repository }}" --issue_number "${{ github.event.issue.number }}"
+          set +e
+          python main.py "${{ secrets.G_T }}" "${{ github.repository }}" --issue_number "${{ github.event.issue.number }}" 2>&1 | tee generate.log
+          rc=${PIPESTATUS[0]}
+          if [ "$rc" -ne 0 ]; then
+            msg=$(tail -n 8 generate.log | tr '\n' ' ' | sed 's/%/%25/g')
+            echo "::error title=main.py failed::${msg}"
+            exit "$rc"
+          fi
 
       - name: Push README
         run: |
