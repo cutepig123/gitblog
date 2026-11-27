@@ -3,6 +3,28 @@ My personal blog using issues and GitHub Actions (随意转载，无需署名)
 [RSS Feed](https://raw.githubusercontent.com/cutepig123/gitblog/master/feed.xml)
 
 ## 最近更新
+- [要向赎楼公司要回的](https://github.com/cutepig123/gitblog/issues/112)--2026-10-15
+- [是否我们可以催促他们按期过户,如果他继续拒绝,能否以他们构成违约来解约?](https://github.com/cutepig123/gitblog/issues/111)--2026-09-27
+- [楼下告楼上](https://github.com/cutepig123/gitblog/issues/110)--2026-09-27
+- [楼下告楼上获得赔偿一半](https://github.com/cutepig123/gitblog/issues/109)--2026-09-27
+- [交房之后告卖家](https://github.com/cutepig123/gitblog/issues/108)--2026-09-27
+- [交房之后告卖家](https://github.com/cutepig123/gitblog/issues/107)--2026-09-27
+- [买方以漏水欺诈为由解约失败反赔偿](https://github.com/cutepig123/gitblog/issues/106)--2026-09-27
+- [交房后发现漏水](https://github.com/cutepig123/gitblog/issues/105)--2026-09-27
+- [买了房子出问题](https://github.com/cutepig123/gitblog/issues/104)--2026-09-26
+- [过户但未能交房判例](https://github.com/cutepig123/gitblog/issues/103)--2026-09-26
+- [20260801好久没更,翻天巨变](https://github.com/cutepig123/gitblog/issues/102)--2026-08-01
+- [20260307](https://github.com/cutepig123/gitblog/issues/101)--2026-03-07
+- [HK1 RBOX K8S](https://github.com/cutepig123/gitblog/issues/100)--2026-03-04
+- [openclaw](https://github.com/cutepig123/gitblog/issues/99)--2026-02-15
+- [英语](https://github.com/cutepig123/gitblog/issues/98)--2025-09-27
+- [言论20250809](https://github.com/cutepig123/gitblog/issues/97)--2025-08-09
+- [窗户](https://github.com/cutepig123/gitblog/issues/96)--2025-07-28
+- [20250622小学插班](https://github.com/cutepig123/gitblog/issues/95)--2025-06-22
+- [TightVNC](https://github.com/cutepig123/gitblog/issues/94)--2025-06-07
+- [completely free: vscode + continue + deepseek coder](https://github.com/cutepig123/gitblog/issues/93)--2025-02-13
+- [言论20250208](https://github.com/cutepig123/gitblog/issues/92)--2025-02-08
+- [Install luarocks](https://github.com/cutepig123/gitblog/issues/91)--2025-01-12
 - [言論20241220](https://github.com/cutepig123/gitblog/issues/90)--2024-12-29
 - [言論20241228](https://github.com/cutepig123/gitblog/issues/89)--2024-12-29
 - [言論20241229](https://github.com/cutepig123/gitblog/issues/88)--2024-12-29
@@ -93,7 +115,6 @@ My personal blog using issues and GitHub Actions (随意转载，无需署名)
 - [项目](https://github.com/cutepig123/gitblog/issues/3)--2023-03-19
 - [做一个modern c++的讲座](https://github.com/cutepig123/gitblog/issues/2)--2023-03-19
 - [程序員怎樣在業餘時間掙到錢？](https://github.com/cutepig123/gitblog/issues/1)--2023-03-19
-## NLP
 - [语音合成tts测试](https://github.com/cutepig123/gitblog/issues/12)--2023-04-07
 - [Openai whisper语音识别测试](https://github.com/cutepig123/gitblog/issues/11)--2023-04-07
 - [alpaca.cpp](https://github.com/cutepig123/gitblog/issues/6)--2023-03-20
