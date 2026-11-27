@@ -11,6 +11,7 @@ on:
       - master
     paths:
       - main.py
+      - .github/workflows/generate_readme.yml
 
 env:
   GITHUB_NAME: cutepig123
